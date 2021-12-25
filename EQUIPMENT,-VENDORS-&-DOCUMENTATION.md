@@ -1,9 +1,22 @@
 # [EQUIPMENT USED FOR ACTION](eq-action)
-- Audio
-- Video
-- Tracking
-- Interception of Communication Channels
-- Visual Surveillance
+## Audio
+- Recorders
+- Transmitters
+## Video
+- Recorders
+- Transmitters
+## Tracking
+- Logging
+- Online
+## Cyber Security
+- Breaking & Interception
+  - Wireless
+    - WiFi, Bluetooth, ZigBee, LoRa
+    - GSM/UMTS/LTE
+      - IMSI Catchers
+    - Wireless Tags [BLE, UHF, TPMS]
+  - Wired
+## Visual Surveillance
 
 # [EQUIPMENT USED FOR COUNTERACTION](eq-counteraction)
 ## Search activities
