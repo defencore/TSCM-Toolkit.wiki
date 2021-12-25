@@ -6,6 +6,7 @@
 | | [GEM-PRO](https://www.hik-consulting.pl/files/ACU.1434.SURVEILLANCE_WEB.pdf) | Professional Grade Quality Long Life Voice Recorder |
 | | [GEM-NANO STEREO](https://www.hik-consulting.pl/files/ACU.1434.SURVEILLANCE_WEB.pdf) | Miniature Long Life STEREO Audio Recorder PCB |
 | | [GEM-ATOM](https://www.hik-consulting.pl/files/ACU.1434.SURVEILLANCE_WEB.pdf) | Smallest Professional  Audio Recorder in the market |
+|![](https://ts-market.com/upload/iblock/e79/Example%20of%20USB%20drive%20recorder%20case-2.jpg)|[Voice Recorder Colibri-SD](https://ts-market.com/products/models/5668/)|Voice recorder Colibri-SD features 2 microphones (Stereo Mode) and micro SD card.<br>High microphones sensitivity enables top-quality recording in a complicated acoustic environment, including noisy areas and streets. Built-in lithium-polymer rechargeable battery allows for at least 20 hours of continuous recording or certain time periods that can be implemented with two types of timers.|
 
 ## Transmitters
 | Image | Device  | Description |
