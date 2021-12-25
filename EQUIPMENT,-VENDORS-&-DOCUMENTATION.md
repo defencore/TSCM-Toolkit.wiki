@@ -18,7 +18,7 @@
   - Wired
 ## Visual Surveillance
 
-# [EQUIPMENT USED FOR COUNTERACTION](eq-counteraction)
+# [EQUIPMENT USED FOR COUNTERACTION](https://github.com/defencore/TSCM-Toolkit/wiki/EQUIPMENT-USED-FOR-COUNTERACTION)
 ## Search activities
 - Radio Frequency Analysis
 - Thermal Imaging
