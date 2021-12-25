@@ -12,7 +12,7 @@
 | ----- | ------- | ----------- |
 | |[GEM-CARD RF](https://www.hik-consulting.pl/files/ACU.1434.SURVEILLANCE_WEB.pdf) |Professional Quality Recording and Transmission together,  concealed in a card shape device |
 | | [GEM-WIFI LITE](https://www.hik-consulting.pl/files/ACU.1434.SURVEILLANCE_WEB.pdf) | Concealed, Long term, Store & Forward PCB Audio Recording  + Live Streaming Via Wi-Fi |
-## Information Gathering
+## Other
 | Image | Device  | Description |
 | ----- | ------- | ----------- |
 |       | [ACU-STS Stereo Stethoscope](https://www.acustek.com/en/through-wall/listen-through-wall/listen-through-wall.html) | Listen and Record Through Wall Stereo Stethoscope designed for professional use. Featuring: highest sensitivity and low noise microphone sensors, high quality amplification unit, full set ready for tactical operation, rugged construction. |
