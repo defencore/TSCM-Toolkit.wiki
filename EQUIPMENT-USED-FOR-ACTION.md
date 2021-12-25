@@ -41,3 +41,5 @@
 - https://www.hik-consulting.pl/files/ACU.1434.THROUGHTHEWALL_WEB.pdf
 - https://www.rvasynergies.co.uk/images/pdf-datasheets/Fox_1_Data_Sheet.pdf
 - https://m.made-in-china.com/product/Low-Noise-Drilling-Machine-731235172.html
+- https://the-gadgeteer.com/2013/09/15/xtreme-life-dvr-and-landscape-stone-surveillance-camera-review/
+- https://www.lawmate-technology.com/covert-cameras/
