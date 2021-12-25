@@ -14,7 +14,7 @@
 | Image | Device  | Description |
 | ------ | ------- | ----------- |
 | ![](https://reiusa.net/wp-content/uploads/2016/06/oscor-blue-spectrum-analyzer.jpg) | [OSCOR­® Blue Spectrum Analyzer](https://reiusa.net/rf-detection/oscor-blue-spectrum-analyzer/) | The OSCOR Blue is a portable spectrum analyzer with a rapid sweep speed and functionality suited for detecting unknown, illegal, disruptive, and anomalous rogue transmissions across a wide frequency range. The OSCOR Blue Spectrum Analyzer is designed to detect illicit eavesdropping signals, perform site surveys for communication systems, conduct radio frequency (RF) emissions analysis, and investigate misuse of the RF spectrum. |
-| | [S.A.I.L.](https://www.acustek.com/en/countermeasures/rf-analysis/digital-far.html) | Signal Acquisition Identification and Location TSCM Signal Analyzer. | |
+|![](https://www.hik-consulting.pl/images/sail.PNG)| [S.A.I.L.](https://www.acustek.com/en/countermeasures/rf-analysis/digital-far.html) | Signal Acquisition Identification and Location TSCM Signal Analyzer.<br/>**Signal Analyzer** : Signal analysis 70 MHz to 6 GHz<br/>**Directionl Finding** : Proprietary DF technique using pre-spaced antenna array.<br/>**GSM** : Real tie cellular analysis , passive interceptin of devices.<br/>**LTE** : LTE analysis with the ability to directinal fin on uplink device.<br/>**Wi-Fi** : Locatin analysis of devices and APs, identifican of prevailing ulink traffic.<br/>**DECT** : Automatic cans of DECT frequency's identiying base stations and mobile devices.<br/>**Bluetooth/BLE** : Real tim Bluetooth analysis of both passive and active.<br/>**DVB/ATSC** : Real tie DVB / ATSC analysis.<br/>**Digital Analog Radio** : Real-tme Radio communicatin P25, NXDN, X2, DStar.<br/>**Zigbee Networks** : Analysis of low power digital communication devices.<br/>**Tetra** : 4 Channel analysis with audio demodulation.<br/>**Flir** : Thermal and digital imaging<br/>**Iridium :** Real tim Iridium satellite analysis. |
 | | [HSA-Q1 Handheld RF Spectrum Analyser](https://www.acustek.com/en/countermeasures/rf-analysis/hsa-q1.html) | The HSA-Q1 is a fully integrated portable RF Spectrum Analyser for professional countermeasures use (TSCM). |
 | | [System sweeps the portable Delta X-2000/6](https://www.das-ua.com/wp-content/uploads/2019/11/DeltaX2000Spec.pdf) | Delta X 2000/6. We present the best equipment to perform sweeps of a portable with a high effectiveness. Locate all types of devices such as wireless cameras, gps locators, microphones spy, phone hidden, etc, Ideal for functions of sousveillance. |
 | | [Delta X G2-6 Portable Sweep System TSCM](https://www.espiamos.com/en/delta-x-g2-6-portable-sweep-system-tscm.html)| Delta X G2-6 is the best Portable TSCM Sweep system that locates all kinds of 5G, 4G, WIFI, GPS devices such as wireless cameras, gps beacons and hidden microphones. High quality device made for professionals. |
@@ -64,8 +64,37 @@
 | ![](https://www.universeal.co.uk/content/images/thumbs/0000097_uni412-security-seals.jpeg) | [UNI412 Security Seals](https://www.universeal.co.uk/uni412-security-seal) | Used to protect communications from laying parallel wires. |
 | ![](https://reiusa.net/wp-content/uploads/2016/08/Ultraviolet-Invisible-Marking-Pen-500x250.png) | [Ultraviolet Invisible Marking Pen](https://reiusa.net/physical-inspection/ultraviolet-inspection-tools/) | Used to mark objects (i.e. screws, wall fixtures) to check for a breach at a later date. |
 
+## Specially equipped meeting rooms
+|  |  |
+|--|--|
+| [ProfiShield Secure Meeting Rooms](https://securemeetingroom.com/) | Secure meeting room are designed and customized to the electromagnetic and acoustic shielding ensure that information does not leak out to unauthorized persons. The system is developed, adapted and approved in accordance with the FMV (Swedish Defence Materiel) maximum security classification SS1 and used today by business, military and authorities around the world. |
+
+## Digital Forensics
+- Identifying traces of spyware use
+
+# Examples from whom to defend against
+- From companies that are engaged in industrial espionage
+- From law enforcement agencies that operate outside the law
+- From unscrupulous business partners
+- From criminals
+- Private detective agencies
+
+As a rule, where some walk, others appear.
+
+
 # Links
 - https://reiusa.net/wp-content/uploads/2021/02/2021_REI_Catalogue.pdf
 - https://www.das-ua.com/wp-content/uploads/2019/11/DeltaX2000Spec.pdf
 - https://www.das-ua.com/wp-content/uploads/2020/08/das-catalog-2020.pdf
-- https://www.hik-consulting.pl/files/ACU.1434.SURVEILLANCE_WEB.pdf
+- https://www.hik-consulting.pl/files/ACU.1576.COUNTERMEASURE_WEB.pdf
+- https://www.hik-consulting.pl/files/SAIL-1212.pdf
+
+## Cognitive information
+- https://cispros.com/services/special-services/covert-camera-installations/
+- https://www.covertltd.com/covert-camera-installations/
+- https://ops-services.co.uk/covert-camera-installation/
+- https://www.mpg.de/12105926/W005_Culture_community_072-077.pdf
+- https://www.wired.com/2012/01/videoconferencing-hijacked/
+- https://www.nita.go.ug/sites/default/files/publications/DRAFT%20-%20SS3%20-%20Security%20Classification%20v1.0.pdf
+- https://www.howelawfirm.com/counter-surveillance-and-bug-sweep-services/offices/
+- https://www.howelawfirm.com/counter-surveillance-and-bug-sweep-services/signs-of-surveillance/
