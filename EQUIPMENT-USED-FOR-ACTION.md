@@ -43,3 +43,5 @@
 - https://m.made-in-china.com/product/Low-Noise-Drilling-Machine-731235172.html
 - https://the-gadgeteer.com/2013/09/15/xtreme-life-dvr-and-landscape-stone-surveillance-camera-review/
 - https://www.lawmate-technology.com/covert-cameras/
+- https://www.syss.de/fileadmin/dokumente/Publikationen/2017/2017_06_01_of-mice-and-keyboards_paper.pdf
+- https://penthertz.com
