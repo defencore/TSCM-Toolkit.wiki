@@ -30,8 +30,6 @@
 |![](https://cdn.spyequipmentuk.co.uk/wp-content/uploads/2011/10/Mystery-shopper-bag.png)|[Bag Camera Ultimate Package](https://www.spyequipmentuk.co.uk/bag-camera-ultimate-package/)|The Bag Camera Ultimate Package is law enforcement grade evidence gathering tool with time/date stamping and full high definition quality video capability. A must for surveillance professionals including Mystery Shoppers and Private Investigators.|
 |![](http://www.onetech.com.tw/files/image/%E6%8B%BE%E9%9F%B3%E5%99%A8/2s.png)|[OTP-RS280](http://www.onetech.com.tw/?313,otp-rs280-mini-wifi-live-listening-and-audio-recorder)|Mini WIFI live listening and audio recorder|
 
-#### _All information is freely available on the Internet, it can be found by following the links_
-
 # Links
 - [ACUSTEK Surveillance Covert Audio and Video PRODUCT CATALOGUE](https://www.hik-consulting.pl/files/ACU.1434.SURVEILLANCE_WEB.pdf)
 - [ACUSTEK Through Wall PRODUCT CATALOGUE](https://www.hik-consulting.pl/files/ACU.1434.THROUGHTHEWALL_WEB.pdf)
@@ -44,3 +42,5 @@
 - https://www.syss.de/fileadmin/dokumente/Publikationen/2017/2017_06_01_of-mice-and-keyboards_paper.pdf
 - [SPY EQUIPMENT UK](https://www.spyequipmentuk.co.uk/spy-cameras/sc-view-all/)
 - https://penthertz.com
+
+> _All information is freely available on the Internet, it can be found by following the links_
